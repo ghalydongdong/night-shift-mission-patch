@@ -6,5 +6,5 @@
 
 A high-contrast retro-futuristic mission patch: striped sun, rocket, robot operator in the window, stitched ring.
 
-Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) with PIL only, no network.
+Run `python3 main.py`; it writes `/output/entry.png` (1024x1024 PNG) pre-rendered PNG (render.py) copied by stdlib-only main.py, no network.
 Entered at zero fee.
